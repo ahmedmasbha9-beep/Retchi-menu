@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Retchi | منيو المقهى</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --pistachio: #A8D5BA;
+      --wood: #C19A6B;
+      --ink: #2A2A2A;
+      --cream: #F7F4EF;
+      --shadow-soft: 0 12px 30px rgba(0,0,0,0.12);
+      --shadow-hard: 0 18px 40px rgba(0,0,0,0.16);
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(135deg, #EEE6DA 0%, #F9F6F2 100%);
+      color:var(--ink);
+      font-family:"Tajawal", sans-serif;
+    }
+
+    /* شعار */
+    .logo-bar{
+      background:var(--pistachio);
+      padding:20px;
+      text-align:center;
+    }
+    .logo-bar h1{
+      margin:0;
+      font-size:2rem;
+      font-weight:800;
+      color:#fff;
+      letter-spacing:1px;
+    }
+
+    /* شريط علوي */
+    .topbar{
+      background:linear-gradient(to left, rgba(168,213,186,0.85), rgba(193,154,107,0.85));
+      padding:10px;
+      text-align:center;
+    }
+    .topbar a{
+      text-decoration:none;
+      color:#1f3b2e;
+      margin:0 10px;
+      font-weight:600;
+    }
+
+    /* البطل */
+    .hero{
+      max-width:900px;
+      margin:30px auto;
+      background:#fff;
+      border-radius:18px;
+      padding:30px;
+      box-shadow:var(--shadow-soft);
+      text-align:center;
+      transform-style:preserve-3d;
+    }
+    .hero h2{
+      margin:0 0 10px;
+      font-size:1.8rem;
+      font-weight:800;
+      color:#1f3b2e;
+    }
+    .hero p{
+      margin:0;
+      font-weight:600;
+      color:#4c3a26;
+    }
+
+    /* الأقسام */
+    .sections{
+      max-width:1100px;
+      margin:20px auto;
+      display:grid;
+      grid-template-columns:1fr 1fr 1fr;
+      gap:20px;
+    }
+    @media(max-width:900px){.sections{grid-template-columns:1fr 1fr}}
+    @media(max-width:600px){.sections{grid-template-columns:1fr}}
+
+    .panel{
+      background:#fff;
+      border-radius:18px;
+      padding:18px;
+      box-shadow:var(--shadow-soft);
+      transition:.3s;
+    }
+    .panel:hover{transform:translateY(-4px);box-shadow:var(--shadow-hard)}
+    .panel h3{
+      margin:0 0 10px;
+      font-size:1.3rem;
+      font-weight:800;
+      color:#1f3b2e;
+    }
+    .item{
+      display:flex;justify-content:space-between;
+      padding:10px;
+      border-bottom:1px solid #eee;
+    }
+    .item:last-child{border-bottom:none}
+    .item-name{font-weight:700}
+    .item-desc{font-size:.9rem;color:#555}
+    .price{
+      background:var(--wood);
+      color:#fff;
+      padding:6px 10px;
+      border-radius:10px;
+      font-weight:700;
+    }
+
+    footer{
+      margin-top:30px;
+      padding:20px;
+      background:linear-gradient(to left, rgba(168,213,186,0.25), rgba(193,154,107,0.25));
+      text-align:center;
+      font-weight:600;
+      color:#3a2c1f;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- شعار -->
+  <div class="logo-bar">
+    <h1>Retchi Café</h1>
+  </div>
+
+  <!-- شريط علوي -->
+  <div class="topbar">
+    <a href="#juices">العصائر والشروبات</a>
+    <a href="#savory">الكريبات الحارة</a>
+    <a href="#sweet">الكريب الحلو</a>
+  </div>
+
+  <!-- البطل -->
+  <section class="hero">
+    <h2>تجربة مقهى راقية</h2>
+    <p>حيث يلتقي الذوق الرفيع مع أجواء مميزة</p>
+  </section>
+
+  <!-- الأقسام -->
+  <main class="sections">
+    <section id="juices" class="panel">
+      <h3>العصائر والشروبات</h3>
+      <div class="item"><div><div class="item-name">عصير برتقال</div><div class="item-desc">انتعاش طبيعي يضيء يومك</div></div><div class="price">12</div></div>
+      <div class="item"><div><div class="item-name">ليمون بالنعناع</div><div class="item-desc">نسمة منعشة تجمع الحموضة والعطر</div></div><div class="price">10</div></div>
+      <div class="item"><div><div class="item-name">سموذي أفوكادو</div><div class="item-desc">قوام حريري ولمسة عسل</div></div><div class="price">16</div></div>
+      <div class="item"><div><div class="item-name">شاي مغربي</div><div class="item-desc">دفء الضيافة ورائحة النعناع</div></div><div class="price">8</div></div>
+      <div class="item"><div><div class="item-name">قهوة مختصة</div><div class="item-desc">استخلاص متقن ونكهة فريدة</div></div><div class="price">12</div></div>
+    </section>
+
+    <section id="savory" class="panel">
+      <h3>الكريبات الحارة</h3>
+      <div class="item"><div><div class="item-name">كريب دجاج</div><div class="item-desc">عجينة رقيقة تعانق الحشوة</div></div><div class="price">18</div></div>
+      <div class="item"><div><div class="item-name">كريب تركي</div><div class="item-desc">نكهة غنية ولمسة حارة</div></div><div class="price">20</div></div>
+      <div class="item"><div><div class="item-name">كريب تونة</div><div class="item-desc">توازن بين الطراوة والنكهة</div></div><div class="price">17</div></div>
+      <div class="item"><div><div class="item-name">كريب خضار</div><div class="item-desc">خليط طازج يرضي الذوق الصحي</div></div><div class="price">15</div></div>
+    </section>
+
+    <section id="sweet" class="panel">
+      <h3>الكريب الحلو</h3>
+      <div class="item"><div><div class="item-name">كريب نوتيلا</div><div class="item-desc">شوكولاتة حريرية مع لمسة فاكهة</div></div><div class="price">16</div></div>
+      <div class="item"><div><div class="item-name">كريب لوتس</div><div class="item-desc">نكهة فريدة تحتفي باللحظة</div></div><div class="price">18</div></div>
+      <div class="item"><div><div class="item-name">كريب فراولة</div><div class="item-desc">حلاوة طبيعية ولمسة منعشة</div></div><div class="price">17</div></div>
+      <div class="item"><div><div class="item-name">كريب كراميل</div><div class="item-desc">قوام لامع يذوب في
